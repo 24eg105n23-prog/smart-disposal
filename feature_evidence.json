@@ -1,0 +1,73 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-session-6-requirements-for-the-smart-disposal-system",
+      "featureTitle": "Implement session 6 requirements for the Smart Disposal system",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/layout/Navigation.tsx",
+        "frontend/src/components/sensors/SensorCard.tsx",
+        "frontend/src/hooks/useSensorData.ts",
+        "frontend/src/pages/SensorMonitoringPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-session-7-requirements-for-the-smart-disposal-system",
+      "featureTitle": "Implement session 7 requirements for the Smart Disposal system",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/layout/Navigation.tsx",
+        "frontend/src/components/staff/StaffCard.tsx",
+        "frontend/src/components/tasks/TaskCard.tsx",
+        "frontend/src/hooks/useTaskData.ts",
+        "frontend/src/pages/TaskManagementPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-session-8-requirements-for-the-smart-disposal-system",
+      "featureTitle": "Implement session 8 requirements for the Smart Disposal system",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/buildings/BuildingBinList.tsx",
+        "frontend/src/components/buildings/BuildingInfo.tsx",
+        "frontend/src/components/dashboard/BinCard.tsx",
+        "frontend/src/pages/BinDashboardPage.tsx",
+        "frontend/src/pages/BuildingDetailPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

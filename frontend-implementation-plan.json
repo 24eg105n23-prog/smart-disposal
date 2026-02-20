@@ -1,0 +1,125 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Implement sessions 6, 7, and 8 requirements for Smart Disposal system",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Implement session 6 requirements for the Smart Disposal system",
+      "acceptanceCriteria": [
+        "All session 6 requirements are fully implemented",
+        "Implementation follows existing code patterns and conventions",
+        "Changes are tested and functional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SensorMonitoringPage.tsx",
+          "operation": "create",
+          "description": "Create sensor monitoring page to display real-time sensor readings for bins across buildings, showing sensor type, last reading timestamp, and bin association with status indicators"
+        },
+        {
+          "path": "frontend/src/components/sensors/SensorCard.tsx",
+          "operation": "create",
+          "description": "Create card component for displaying individual sensor details including sensor ID, type, associated bin, and last reading with formatted timestamp. Wire in generated sensor-icon.dim_128x128.png from frontend/public/assets/generated/sensor-icon.dim_128x128.png"
+        },
+        {
+          "path": "frontend/src/hooks/useSensorData.ts",
+          "operation": "create",
+          "description": "Create React Query hooks for fetching sensor data using backend methods getAllSensorsForBin and getSensor, with proper error handling and loading states"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route configuration for /sensors path to render SensorMonitoringPage within the existing router setup"
+        },
+        {
+          "path": "frontend/src/components/layout/Navigation.tsx",
+          "operation": "modify",
+          "description": "Add Sensors navigation link to the header menu with active state highlighting consistent with existing navigation items"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement session 7 requirements for the Smart Disposal system",
+      "acceptanceCriteria": [
+        "All session 7 requirements are fully implemented",
+        "Implementation follows existing code patterns and conventions",
+        "Changes are tested and functional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/TaskManagementPage.tsx",
+          "operation": "create",
+          "description": "Create task management page displaying unfinished tasks for staff members with task details, assigned bins, routes, and status tracking"
+        },
+        {
+          "path": "frontend/src/components/tasks/TaskCard.tsx",
+          "operation": "create",
+          "description": "Create card component for displaying individual task details including task ID, assigned staff, bin location, route information, and status with color-coded indicators"
+        },
+        {
+          "path": "frontend/src/hooks/useTaskData.ts",
+          "operation": "create",
+          "description": "Create React Query hooks for fetching task data using backend method getUnfinishedTasksForStaff with proper caching and error handling"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route configuration for /tasks path to render TaskManagementPage within the existing router setup"
+        },
+        {
+          "path": "frontend/src/components/layout/Navigation.tsx",
+          "operation": "modify",
+          "description": "Add Tasks navigation link to the header menu with active state highlighting consistent with existing navigation items"
+        },
+        {
+          "path": "frontend/src/components/staff/StaffCard.tsx",
+          "operation": "modify",
+          "description": "Add link to view tasks for the staff member, integrating with the new TaskManagementPage"
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement session 8 requirements for the Smart Disposal system",
+      "acceptanceCriteria": [
+        "All session 8 requirements are fully implemented",
+        "Implementation follows existing code patterns and conventions",
+        "Changes are tested and functional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/BuildingDetailPage.tsx",
+          "operation": "create",
+          "description": "Create detailed building view page displaying comprehensive building information including floor count, address, associated bins, and sensors. Wire in generated building-icon.dim_128x128.png from frontend/public/assets/generated/building-icon.dim_128x128.png"
+        },
+        {
+          "path": "frontend/src/components/buildings/BuildingInfo.tsx",
+          "operation": "create",
+          "description": "Create component for displaying building details with floor count, address, and metadata in a structured layout"
+        },
+        {
+          "path": "frontend/src/components/buildings/BuildingBinList.tsx",
+          "operation": "create",
+          "description": "Create component for displaying all bins associated with a building in a grid or list layout, reusing BinCard component"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route configuration for /buildings/:id path to render BuildingDetailPage with dynamic building ID parameter"
+        },
+        {
+          "path": "frontend/src/pages/BinDashboardPage.tsx",
+          "operation": "modify",
+          "description": "Add clickable links from building selector to navigate to detailed building view page"
+        },
+        {
+          "path": "frontend/src/components/dashboard/BinCard.tsx",
+          "operation": "modify",
+          "description": "Add link to view bin details and navigate to associated building detail page. Wire in generated bin-icon.dim_128x128.png from frontend/public/assets/generated/bin-icon.dim_128x128.png"
+        }
+      ]
+    }
+  ]
+}
